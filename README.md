@@ -12,7 +12,9 @@ I currently work on consent SDKs at Didomi: first the web SDK, then connected TV
 
 ## Next
 
-A small Python service that decides which users get which message and when, and measures what works. Flask and PostgreSQL.
+**Snake**: I wrote the first version in Turbo Pascal, at school. It had points and a leaderboard, and my classmates played it. I'm going to rebuild it for the browser, playable offline, with a small Python API behind the shared leaderboard.
+
+**Campaign engine**: a small Python service that decides which users get which message and when, and measures what works. Flask and PostgreSQL.
 
 ## Stack
 
