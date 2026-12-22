@@ -12,7 +12,7 @@ I currently work on consent SDKs at Didomi: first the web SDK, then connected TV
 
 ## Next
 
-A messaging campaign service in Python, with Flask and PostgreSQL.
+A small Python service that decides which users get which message and when, and measures what works. Flask and PostgreSQL.
 
 ## Stack
 
